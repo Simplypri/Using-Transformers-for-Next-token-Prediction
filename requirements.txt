@@ -1,0 +1,5 @@
+Python 3.8+
+
+VS code(CUDA-enabled)
+or
+Google Colab (GPU recommended  for faster training)
